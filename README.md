@@ -12,6 +12,17 @@
 
 <p align="center"><img src="assets/features.png" alt="VELA 功能" width="100%"></p>
 
+## 界面预览
+
+<p align="center">
+  <img src="assets/preview-home.png" alt="主页轮播" width="19%">
+  <img src="assets/preview-detail.png" alt="详情与播放来源" width="19%">
+  <img src="assets/preview-player.png" alt="播放加载光盘" width="19%">
+  <img src="assets/preview-library.png" alt="资源库" width="19%">
+  <img src="assets/preview-settings.png" alt="外观设置" width="19%">
+</p>
+<p align="center">主页轮播每次换批 · 详情来源卡带码率与呼吸灯 · 播放加载光盘与 logo 飞角常驻 · 资源库站源切换 · 外观里播放按钮 4 种样式</p>
+
 ## 功能一览
 
 | 板块 | 内容 |
